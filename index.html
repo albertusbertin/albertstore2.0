@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeminiStore | Marketplace Gadget & Lifestyle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">Gemini<span class="text-orange-500">Store</span></a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#" class="text-gray-600 hover:text-blue-600">Beranda</a>
+                <a href="#produk" class="text-gray-600 hover:text-blue-600">Produk</a>
+                <a href="#pesan" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Pesan Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-blue-600 py-16 text-white text-center">
+        <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Belanja Gadget Impian Anda</h1>
+        <p class="text-lg opacity-90">Kualitas Premium, Harga Minimum, Pengiriman Cepat.</p>
+    </header>
+
+    <main id="produk" class="container mx-auto px-6 py-12">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Produk Terpopuler</h2>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+            
+            <div class="bg-white rounded-xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80" alt="Headphone" class="w-full h-48 object-cover group-hover:scale-105 transition-transform">
+                <div class="p-4">
+                    <h3 class="font-bold text-gray-800 truncate">Pro Audio Headphone</h3>
+                    <p class="text-sm text-gray-500 mt-1 line-clamp-2">Suara jernih dengan fitur noise cancelling terbaik.</p>
+                    <p class="text-orange-500 font-bold mt-3 text-lg">Rp 1.250.000</p>
+                    <button onclick="pilihProduk('Pro Audio Headphone')" class="mt-4 w-full border border-blue-600 text-blue-600 py-2 rounded-lg hover:bg-blue-600 hover:text-white transition">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80" alt="Watch" class="w-full h-48 object-cover group-hover:scale-105 transition-transform">
+                <div class="p-4">
+                    <h3 class="font-bold text-gray-800 truncate">Smartwatch Series X</h3>
+                    <p class="text-sm text-gray-500 mt-1 line-clamp-2">Pantau kesehatan dan notifikasi dalam satu genggaman.</p>
+                    <p class="text-orange-500 font-bold mt-3 text-lg">Rp 2.100.000</p>
+                    <button onclick="pilihProduk('Smartwatch Series X')" class="mt-4 w-full border border-blue-600 text-blue-600 py-2 rounded-lg hover:bg-blue-600 hover:text-white transition">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1526170315873-3a9d66ee7a94?w=500&q=80" alt="Camera" class="w-full h-48 object-cover group-hover:scale-105 transition-transform">
+                <div class="p-4">
+                    <h3 class="font-bold text-gray-800 truncate">Instax Mini Retro</h3>
+                    <p class="text-sm text-gray-500 mt-1 line-clamp-2">Abadikan momen instan dengan gaya retro yang ikonik.</p>
+                    <p class="text-orange-500 font-bold mt-3 text-lg">Rp 950.000</p>
+                    <button onclick="pilihProduk('Instax Mini Retro')" class="mt-4 w-full border border-blue-600 text-blue-600 py-2 rounded-lg hover:bg-blue-600 hover:text-white transition">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm hover:shadow-xl transition duration-300 border border-gray-100 overflow-hidden group">
+                <img src="https://images.unsplash.com/photo-1542496658-e33a6d0d50f6?w=500&q=80" alt="Desk Lamp" class="w-full h-48 object-cover group-hover:scale-105 transition-transform">
+                <div class="p-4">
+                    <h3 class="font-bold text-gray-800 truncate">Modern Desk Lamp</h3>
+                    <p class="text-sm text-gray-500 mt-1 line-clamp-2">Lampu meja minimalis dengan pengaturan terang cahaya.</p>
+                    <p class="text-orange-500 font-bold mt-3 text-lg">Rp 320.000</p>
+                    <button onclick="pilihProduk('Modern Desk Lamp')" class="mt-4 w-full border border-blue-600 text-blue-600 py-2 rounded-lg hover:bg-blue-600 hover:text
+
